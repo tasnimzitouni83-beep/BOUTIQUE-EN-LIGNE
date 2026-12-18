@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Jolie Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>♡ Ma Jolie Boutique ♡</h1>
+    <p>La beauté est dans les petits détails</p>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#produits">Produits</a>
+        <a href="#panier">Mon panier</a>
+        <a href="#commande">Commande</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="accueil" class="accueil">
+    <h2>Bienvenue dans notre boutique ♡</h2>
+    <p>Découvrez nos produits pour la maison, la cuisine, la mode et la décoration.</p>
+    <a href="#produits" class="lien">Découvrir nos produits</a>
+</section>
+
+<section class="statistiques">
+    <div class="stat">
+        <h3>Nos produits</h3>
+        <p id="nombre-produits">12</p>
+    </div>
+
+    <div class="stat">
+        <h3>Articles achetés</h3>
+        <p id="nombre-articles">0</p>
+    </div>
+
+    <div class="stat">
+        <h3>Total à payer</h3>
+        <p id="total-general">0 DT</p>
+    </div>
+</section>
+
+<section id="produits">
+    <h2>♡ Notre collection ♡</h2>
+    <p class="intro">Choisissez vos articles préférés !</p>
+
+    <div class="recherche">
+        <input type="text" id="recherche" placeholder="Rechercher un produit...">
+
+        <select id="categorie-filtre">
+            <option value="Tous">Toutes les catégories</option>
+            <option value="Cuisine">Cuisine</option>
+            <option value="Décoration">Décoration</option>
+            <option value="Accessoires">Accessoires</option>
+            <option value="Mode">Mode</option>
+        </select>
+
+        <button type="button" id="rechercher-btn">Rechercher</button>
+        <button type="button" id="tout-afficher">Tout afficher</button>
+    </div>
+
+    <div class="produits">
+
+        <article class="carte-produit" data-categorie="Cuisine">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700" alt="Ustensiles de cuisine">
+            <button type="button" class="coeur">♡</button>
+            <h3>Ustensiles de cuisine</h3>
+            <p>Kit pratique pour la cuisine</p>
+            <p class="prix">25 DT</p>
+            <p class="remise">Remise : 10%</p>
+            <button type="button" class="acheter" data-nom="Ustensiles de cuisine" data-prix="25" data-remise="10">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Cuisine">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Accessoires de cuisine">
+            <button type="button" class="coeur">♡</button>
+            <h3>Accessoires de cuisine</h3>
+            <p>Pour préparer vos recettes</p>
+            <p class="prix">32 DT</p>
+            <p class="remise">Remise : 5%</p>
+            <button type="button" class="acheter" data-nom="Accessoires de cuisine" data-prix="32" data-remise="5">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Décoration">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700" alt="Décoration">
+            <button type="button" class="coeur">♡</button>
+            <h3>Décoration maison</h3>
+            <p>Une touche élégante</p>
+            <p class="prix">45 DT</p>
+            <p class="remise">Remise : 15%</p>
+            <button type="button" class="acheter" data-nom="Décoration maison" data-prix="45" data-remise="15">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Décoration">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Objet décoratif">
+            <button type="button" class="coeur">♡</button>
+            <h3>Objet décoratif</h3>
+            <p>Pour embellir votre maison</p>
+            <p class="prix">38 DT</p>
+            <p class="remise">Remise : 0%</p>
+            <button type="button" class="acheter" data-nom="Objet décoratif" data-prix="38" data-remise="0">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Accessoires">
+            <img src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?w=700" alt="Sac à main">
+            <button type="button" class="coeur">♡</button>
+            <h3>Sac à main</h3>
+            <p>Un sac élégant</p>
+            <p class="prix">45 DT</p>
+            <p class="remise">Remise : 10%</p>
+            <button type="button" class="acheter" data-nom="Sac à main" data-prix="45" data-remise="10">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Mode">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700" alt="Chaussures">
+            <button type="button" class="coeur">♡</button>
+            <h3>Chaussures</h3>
+            <p>Confort et style</p>
+            <p class="prix">89 DT</p>
+            <p class="remise">Remise : 10%</p>
+            <button type="button" class="acheter" data-nom="Chaussures" data-prix="89" data-remise="10">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Mode">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Vêtement">
+            <button type="button" class="coeur">♡</button>
+            <h3>Vêtement</h3>
+            <p>Style moderne</p>
+            <p class="prix">60 DT</p>
+            <p class="remise">Remise : 5%</p>
+            <button type="button" class="acheter" data-nom="Vêtement" data-prix="60" data-remise="5">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Accessoires">
+            <img src="https://images.unsplash.com/photo-1623998021446-45cd9b269056?w=700" alt="Montre">
+            <button type="button" class="coeur">♡</button>
+            <h3>Montre</h3>
+            <p>Une montre élégante</p>
+            <p class="prix">65 DT</p>
+            <p class="remise">Remise : 15%</p>
+            <button type="button" class="acheter" data-nom="Montre" data-prix="65" data-remise="15">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Accessoires">
+            <img src="https://images.unsplash.com/photo-1587310311582-aa7610e90826?w=700" alt="Lunettes">
+            <button type="button" class="coeur">♡</button>
+            <h3>Lunettes</h3>
+            <p>Accessoire tendance</p>
+            <p class="prix">35 DT</p>
+            <p class="remise">Remise : 0%</p>
+            <button type="button" class="acheter" data-nom="Lunettes" data-prix="35" data-remise="0">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Cuisine">
+            <img src="C:\Users\tasni\Downloads\fa69cf73-e4bc-4638-88ab-a8361dd99ee2.png" alt="Vaisselle">
+            <button type="button" class="coeur">♡</button>
+            <h3>Vaisselle</h3>
+            <p>Pour votre table</p>
+            <p class="prix">55 DT</p>
+            <p class="remise">Remise : 10%</p>
+            <button type="button" class="acheter" data-nom="Vaisselle" data-prix="55" data-remise="10">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Décoration">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700" alt="Lampe">
+            <button type="button" class="coeur">♡</button>
+            <h3>Lampe décorative</h3>
+            <p>Une lumière douce</p>
+            <p class="prix">48 DT</p>
+            <p class="remise">Remise : 5%</p>
+            <button type="button" class="acheter" data-nom="Lampe décorative" data-prix="48" data-remise="5">Ajouter au panier</button>
+        </article>
+
+        <article class="carte-produit" data-categorie="Cuisine">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=700" alt="Accessoire maison">
+            <button type="button" class="coeur">♡</button>
+            <h3>Accessoire maison</h3>
+            <p>Pratique au quotidien</p>
+            <p class="prix">29 DT</p>
+            <p class="remise">Remise : 0%</p>
+            <button type="button" class="acheter" data-nom="Accessoire maison" data-prix="29" data-remise="0">Ajouter au panier</button>
+        </article>
+
+    </div>
+    <p id="message-recherche"></p>
+</section>
+
+<section id="panier">
+    <h2>♡ Mon panier et mes ventes ♡</h2>
+    <p class="intro">Les produits ajoutés apparaissent automatiquement dans ce tableau.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Produit</th>
+                <th>Prix unitaire</th>
+                <th>Quantité</th>
+                <th>Remise</th>
+                <th>Sous-total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="table-panier">
+            <tr id="panier-vide">
+                <td colspan="6">Votre panier est vide ♡</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="facture">
+        <p>Total avant remise : <strong id="avant-remise">0 DT</strong></p>
+        <p>Total des remises : <strong id="total-remise">0 DT</strong></p>
+        <h3>Total à payer : <span id="a-payer">0 DT</span></h3>
+
+        <button type="button" id="calculer">Calculer le total</button>
+        <button type="button" id="vider-panier" class="danger">Vider le panier</button>
+    </div>
+</section>
+
+<section id="commande" class="commande">
+    <h2>♡ Formulaire de commande ♡</h2>
+    <p class="intro">Veuillez remplir vos informations pour confirmer votre commande.</p>
+
+    <form id="form-commande">
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+
+            <label for="nom">Nom et prénom :</label>
+            <input type="text" id="nom" placeholder="Votre nom complet" required>
+
+            <label for="email">Adresse e-mail :</label>
+            <input type="email" id="email" placeholder="exemple@email.com" required>
+
+            <label for="telephone">Téléphone :</label>
+            <input type="tel" id="telephone" placeholder="Votre numéro" required>
+
+            <label for="adresse">Adresse :</label>
+            <textarea id="adresse" placeholder="Votre adresse complète" required></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Détails de la commande</legend>
+
+            <label for="couleur">Couleur préférée :</label>
+            <select id="couleur" required>
+                <option value="">Choisir une couleur</option>
+                <option>Rose</option>
+                <option>Blanc</option>
+                <option>Noir</option>
+                <option>Beige</option>
+                <option>Bleu</option>
+            </select>
+
+            <label for="paiement">Mode de paiement :</label>
+            <select id="paiement" required>
+                <option value="">Choisir un mode de paiement</option>
+                <option>Espèces à la livraison</option>
+                <option>Carte bancaire</option>
+            </select>
+
+            <label for="livraison">Mode de livraison :</label>
+            <select id="livraison" required>
+                <option value="">Choisir la livraison</option>
+                <option>Livraison à domicile</option>
+                <option>Retrait en magasin</option>
+            </select>
+
+            <label for="commentaire">Remarques :</label>
+            <textarea id="commentaire" placeholder="Écrivez vos remarques ici..."></textarea>
+        </fieldset>
+
+        <div class="conditions">
+            <input type="checkbox" id="conditions" required>
+            <label for="conditions">J'accepte les conditions de la boutique.</label>
+        </div>
+
+        <button type="submit" class="confirmer">Confirmer la commande</button>
+        <button type="reset" class="effacer">Effacer le formulaire</button>
+
+        <p id="message-commande"></p>
+    </form>
+</section>
+
+<section id="contact" class="contact">
+    <h2>♡ Contactez-nous ♡</h2>
+    <p>Email : contact@majolieboutique.com</p>
+    <p>Téléphone : 00 000 000</p>
+    <p>Merci pour votre visite !</p>
+</section>
+
+</main>
+
+<footer>
+    <p>♡ Ma Jolie Boutique - 2026 ♡</p>
+    <p>Merci de votre confiance !</p>
+</footer>
+
+<script>
+    let panier = [];
+
+    let boutonsAcheter = document.querySelectorAll(".acheter");
+
+    let tableauPanier = document.getElementById("table-panier");
+
+    boutonsAcheter.forEach(function(bouton) {
+        bouton.addEventListener("click", function() {
+
+            let nom = bouton.getAttribute("data-nom");
+            let prix = Number(bouton.getAttribute("data-prix"));
+            let remise = Number(bouton.getAttribute("data-remise"));
+
+            let trouve = false;
+
+            panier.forEach(function(produit) {
+                if (produit.nom === nom) {
+                    produit.quantite = produit.quantite + 1;
+                    trouve = true;
+                }
+            });
+
+            if (trouve === false) {
+                panier.push({
+                    nom: nom,
+                    prix: prix,
+                    remise: remise,
+                    quantite: 1
+                });
+            }
+
+            afficherPanier();
+        });
+    });
+
+    function afficherPanier() {
+
+        tableauPanier.innerHTML = "";
+
+        if (panier.length === 0) {
+            tableauPanier.innerHTML =
+                "<tr><td colspan='6'>Votre panier est vide ♡</td></tr>";
+        }
+
+        panier.forEach(function(produit, index) {
+
+            let sousTotal = produit.prix * produit.quantite;
+            let prixFinal = sousTotal - (sousTotal * produit.remise / 100);
+
+            let ligne = document.createElement("tr");
+
+            ligne.innerHTML =
+                "<td>" + produit.nom + "</td>" +
+                "<td>" + produit.prix + " DT</td>" +
+                "<td>" + produit.quantite + "</td>" +
+                "<td>" + produit.remise + "%</td>" +
+                "<td>" + prixFinal.toFixed(2) + " DT</td>" +
+                "<td><button type='button' class='supprimer' data-index='" + index + "'>Supprimer</button></td>";
+
+            tableauPanier.appendChild(ligne);
+        });
+
+        calculerTotal();
+        document.getElementById("nombre-articles").textContent = nombreArticles();
+    }
+
+    function nombreArticles() {
+        let total = 0;
+
+        panier.forEach(function(produit) {
+            total = total + produit.quantite;
+        });
+
+        return total;
+    }
+
+    function calculerTotal() {
+
+        let totalAvant = 0;
+        let totalRemises = 0;
+        let totalFinal = 0;
+
+        panier.forEach(function(produit) {
+
+            let sousTotal = produit.prix * produit.quantite;
+            let remise = sousTotal * produit.remise / 100;
+
+            totalAvant = totalAvant + sousTotal;
+            totalRemises = totalRemises + remise;
+            totalFinal = totalFinal + sousTotal - remise;
+        });
+
+        document.getElementById("avant-remise").textContent =
+            totalAvant.toFixed(2) + " DT";
+
+        document.getElementById("total-remise").textContent =
+            totalRemises.toFixed(2) + " DT";
+
+        document.getElementById("a-payer").textContent =
+            totalFinal.toFixed(2) + " DT";
+
+        document.getElementById("total-general").textContent =
+            totalFinal.toFixed(2) + " DT";
+    }
+
+    tableauPanier.addEventListener("click", function(event) {
+
+        if (event.target.classList.contains("supprimer")) {
+
+            let index = Number(event.target.getAttribute("data-index"));
+
+            panier.splice(index, 1);
+
+            afficherPanier();
+        }
+    });
+
+    document.getElementById("calculer").addEventListener("click", function() {
+        calculerTotal();
+    });
+
+    document.getElementById("vider-panier").addEventListener("click", function() {
+        panier = [];
+        afficherPanier();
+    });
+
+    let boutonsCoeur = document.querySelectorAll(".coeur");
+
+    boutonsCoeur.forEach(function(bouton) {
+        bouton.addEventListener("click", function() {
+
+            if (bouton.textContent === "♡") {
+                bouton.textContent = "♥";
+                bouton.classList.add("favori");
+            } else {
+                bouton.textContent = "♡";
+                bouton.classList.remove("favori");
+            }
+        });
+    });
+
+    document.getElementById("rechercher-btn").addEventListener("click", function() {
+
+        let texte = document.getElementById("recherche").value.toLowerCase();
+        let categorie = document.getElementById("categorie-filtre").value;
+
+        let cartes = document.querySelectorAll(".carte-produit");
+        let resultat = 0;
+
+        cartes.forEach(function(carte) {
+
+            let nom = carte.querySelector("h3").textContent.toLowerCase();
+            let cat = carte.getAttribute("data-categorie");
+
+            if (nom.includes(texte) && (categorie === "Tous" || cat === categorie)) {
+                carte.hidden = false;
+                resultat++;
+            } else {
+                carte.hidden = true;
+            }
+        });
+
+        document.getElementById("message-recherche").textContent =
+            resultat + " produit(s) trouvé(s).";
+    });
+
+    document.getElementById("tout-afficher").addEventListener("click", function() {
+
+        let cartes = document.querySelectorAll(".carte-produit");
+
+        cartes.forEach(function(carte) {
+            carte.hidden = false;
+        });
+
+        document.getElementById("recherche").value = "";
+        document.getElementById("categorie-filtre").value = "Tous";
+        document.getElementById("message-recherche").textContent = "";
+    });
+
+    document.getElementById("form-commande").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (panier.length === 0) {
+            document.getElementById("message-commande").textContent =
+                "Votre panier est vide. Ajoutez un produit avant de commander.";
+        } else {
+
+            let nomClient = document.getElementById("nom").value;
+
+            document.getElementById("message-commande").textContent =
+                "Merci " + nomClient + " ! Votre commande a été enregistrée.";
+
+            this.reset();
+
+            panier = [];
+            afficherPanier();
+        }
+    });
+
+    afficherPanier();
+</script>
+
+</body>
+</html>
